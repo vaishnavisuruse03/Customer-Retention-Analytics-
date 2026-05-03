@@ -1,0 +1,101 @@
+CustomerID,Tenure,MonthlyCharges,Contract,Churn
+1,36,33,Month-to-month,No
+2,17,92,One year,No
+3,49,57,Two year,No
+4,8,21,Two year,No
+5,25,101,Two year,Yes
+6,9,20,One year,No
+7,10,29,Two year,No
+8,14,88,Two year,Yes
+9,50,92,Month-to-month,No
+10,47,48,Two year,No
+11,39,65,Two year,No
+12,10,24,One year,No
+13,55,106,Month-to-month,Yes
+14,53,59,Two year,No
+15,39,50,One year,No
+16,72,117,Two year,No
+17,27,117,Month-to-month,No
+18,24,97,Month-to-month,No
+19,71,20,Month-to-month,No
+20,33,46,Two year,No
+21,62,101,Month-to-month,No
+22,20,36,One year,Yes
+23,54,113,One year,Yes
+24,39,94,One year,Yes
+25,50,114,Two year,No
+26,2,34,Month-to-month,Yes
+27,49,70,Two year,Yes
+28,42,88,One year,No
+29,11,24,Two year,No
+30,54,48,Month-to-month,Yes
+31,51,114,One year,No
+32,58,38,Two year,No
+33,32,78,Two year,No
+34,67,98,Two year,No
+35,31,27,Month-to-month,Yes
+36,33,64,One year,No
+37,38,72,One year,No
+38,46,75,One year,Yes
+39,46,61,Two year,No
+40,20,75,One year,No
+41,8,32,Two year,No
+42,34,79,One year,Yes
+43,70,66,One year,Yes
+44,27,42,One year,No
+45,1,39,Month-to-month,Yes
+46,1,36,Two year,No
+47,11,87,One year,Yes
+48,5,29,One year,Yes
+49,39,78,Two year,No
+50,10,114,Month-to-month,Yes
+51,14,99,Month-to-month,Yes
+52,41,41,Two year,Yes
+53,63,46,One year,Yes
+54,30,66,One year,No
+55,58,33,One year,No
+56,63,66,One year,No
+57,1,26,Month-to-month,Yes
+58,57,59,One year,Yes
+59,24,88,Month-to-month,No
+60,24,96,One year,Yes
+61,5,89,One year,No
+62,11,98,One year,Yes
+63,60,107,Two year,No
+64,54,60,Two year,Yes
+65,55,47,Month-to-month,Yes
+66,8,97,Month-to-month,Yes
+67,69,41,Month-to-month,No
+68,34,45,One year,No
+69,46,75,One year,Yes
+70,49,34,One year,No
+71,45,115,Two year,No
+72,7,103,One year,No
+73,16,111,Two year,No
+74,26,113,Month-to-month,No
+75,71,56,Month-to-month,Yes
+76,24,88,Two year,No
+77,18,57,Two year,No
+78,23,22,Month-to-month,No
+79,65,117,Month-to-month,Yes
+80,25,76,One year,Yes
+81,51,63,Month-to-month,No
+82,26,44,Two year,Yes
+83,69,110,Two year,No
+84,7,107,Two year,Yes
+85,62,94,One year,No
+86,28,109,Month-to-month,Yes
+87,28,59,Two year,No
+88,19,64,One year,No
+89,12,90,One year,No
+90,47,32,Month-to-month,Yes
+91,59,25,Month-to-month,No
+92,64,88,Two year,No
+93,22,110,Month-to-month,No
+94,47,111,Two year,Yes
+95,69,87,Two year,No
+96,58,106,Two year,Yes
+97,14,90,One year,Yes
+98,65,52,One year,Yes
+99,8,105,Month-to-month,Yes
+100,41,56,One year,No

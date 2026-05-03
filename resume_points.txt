@@ -1,0 +1,3 @@
+- Built end-to-end churn analytics project using SQL, Python, Tableau and Power BI.
+- Identified customer churn drivers and created interactive dashboards.
+- Recommended retention strategies using data insights.

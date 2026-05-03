@@ -1,0 +1,1 @@
+Build KPI cards: Total Customers, Churn Rate, Revenue Lost. Add filters for Gender, Contract, Region.
